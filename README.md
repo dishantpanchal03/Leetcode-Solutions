@@ -195,6 +195,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1882-process-tasks-using-servers) |
 | [2057-smallest-index-with-equal-value](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2057-smallest-index-with-equal-value) |
+| [2256-minimum-average-difference](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -506,6 +507,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Design
