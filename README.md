@@ -402,6 +402,7 @@
 | [1518-water-bottles](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1518-water-bottles) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [3024-type-of-triangle](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3024-type-of-triangle) |
 | [3084-count-substrings-starting-and-ending-with-given-character](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3084-count-substrings-starting-and-ending-with-given-character) |
 | [3360-stone-removal-game](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
@@ -742,6 +743,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
