@@ -134,6 +134,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3886-sum-of-sortable-integers](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Array
@@ -228,6 +229,7 @@
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3833-count-dominant-indices](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3833-count-dominant-indices) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3875-construct-uniform-parity-array-i](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -413,6 +415,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -486,6 +489,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
