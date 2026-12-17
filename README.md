@@ -357,6 +357,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
+| [0190-reverse-bits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0190-reverse-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -561,6 +562,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0029-divide-two-integers) |
 | [0089-gray-code](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0089-gray-code) |
+| [0190-reverse-bits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/dishantpanchal03/Leetcode-Solutions/tree/master/0338-counting-bits) |
